@@ -60,3 +60,18 @@ jobs:
           config_timezone: Asia/Kolkata
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
+
+      # Portfolio performance analytics
+      - name: Portfolio Performance
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: KrishnaDs007
+          filename: metrics-performance.svg
+          base: ""
+
+          plugin_pagespeed: yes
+          plugin_pagespeed_url: https://www.krishnadevashish.com/
+          plugin_pagespeed_detailed: yes
+          plugin_pagespeed_screenshot: no
