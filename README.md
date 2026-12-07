@@ -1,12 +1,11 @@
-
-<!-- ==================== HERO ==================== -->
+# Krishna Devashish
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=230&section=header&text=Krishna%20Devashish&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Senior%20Frontend%20Engineer%20%7C%20Architecture%20%7C%20AI&descSize=17&descAlignY=55" alt="Krishna Devashish"/>
+  <img src="./assets/hero.svg" alt="Krishna Devashish Hero Banner" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+systems%2C+not+just+interfaces.;Frontend+Architecture+%26+System+Design;React+%7C+Next.js+%7C+TypeScript;Building+AI-Powered+Product+Experiences;Always+Learning.+Always+Building." alt="Engineering interests"/>
+  <img src="./assets/terminal.svg" alt="Animated developer terminal" width="100%"/>
 </p>
 
 <p align="center">
@@ -24,20 +23,15 @@
   </a>
 </p>
 
-<!-- ==================== ABOUT ==================== -->
-
 ## 👨‍💻 Behind the Code
 
-I'm a **Senior Frontend Engineer with 9+ years of experience**
-building scalable, accessible and thoughtfully engineered digital products.
+I’m a **Senior Frontend Engineer with 9+ years of experience** building fast, scalable, accessible and thoughtfully engineered digital products.
 
-I work at the intersection of frontend architecture, product engineering,
-developer experience and artificial intelligence.
+I work at the intersection of **frontend architecture, design systems, developer experience, performance engineering and AI-powered product interfaces**.
 
-I enjoy simplifying complex problems, designing reusable systems
-and building products that make a meaningful difference.
+I enjoy simplifying complex requirements, designing reusable systems and building products that make a meaningful difference.
 
-```typescript
+```ts
 const krishna = {
   location: "Bengaluru, India",
   role: "Senior Frontend Engineer",
@@ -63,128 +57,73 @@ const krishna = {
 };
 ```
 
-<!-- ==================== PROJECTS ==================== -->
-
 ## 🚀 Featured Products & Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 Radeion</h3>
-      <p>
-        A multi-part application ecosystem connecting
-        frontend experiences, backend services and
-        browser extension capabilities.
-      </p>
-      <p>
-        <code>React</code>
-        <code>TypeScript</code>
-        <code>Node.js</code>
-      </p>
+    <td width="50%" valign="top" align="center">
       <a href="https://www.radeion.ai/">
-        <img src="https://img.shields.io/badge/Live_Product-0D9488?style=flat-square" alt="Live product"/>
+        <img src="./assets/projects/radeion.svg" alt="Radeion Project Card" width="100%"/>
       </a>
-      <a href="https://github.com/KrishnaDs007/radeion">
-        <img src="https://img.shields.io/badge/Source-334155?style=flat-square&logo=github" alt="Source"/>
-      </a>
-      <br/><br/>
-      <a href="https://github.com/KrishnaDs007/radeion-backend">Backend</a> ·
-      <a href="https://github.com/KrishnaDs007/radeion-extension">Browser Extension</a>
+      <br/>
+      <sub><a href="https://github.com/KrishnaDs007/radeion">Source</a> · <a href="https://github.com/KrishnaDs007/radeion-backend">Backend</a> · <a href="https://github.com/KrishnaDs007/radeion-extension">Extension</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>💰 Expenzo</h3>
-      <p>
-        Modern expense management with transaction
-        tracking, analytics, bill splitting and
-        AI-assisted workflows.
-      </p>
-      <p>
-        <code>Next.js</code>
-        <code>TypeScript</code>
-        <code>AI</code>
-      </p>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/KrishnaDs007/expenzo">
-        <img src="https://img.shields.io/badge/Explore_Project-0D9488?style=flat-square&logo=github" alt="Explore Expenzo"/>
+        <img src="./assets/projects/expenzo.svg" alt="Expenzo Project Card" width="100%"/>
       </a>
+      <br/>
+      <sub><a href="https://github.com/KrishnaDs007/expenzo">Explore repository</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🧩 DSA Visualizer</h3>
-      <p>
-        Interactive learning platform that brings data
-        structures and algorithms to life through
-        step-by-step visualizations.
-      </p>
-      <p>
-        <code>React</code>
-        <code>TypeScript</code>
-        <code>Algorithms</code>
-      </p>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/KrishnaDs007/dsa-vidualiser">
-        <img src="https://img.shields.io/badge/Explore_Project-0D9488?style=flat-square&logo=github" alt="Explore DSA Visualizer"/>
+        <img src="./assets/projects/dsa-visualizer.svg" alt="DSA Visualizer Project Card" width="100%"/>
       </a>
+      <br/>
+      <sub><a href="https://github.com/KrishnaDs007/dsa-vidualiser">Explore repository</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Engineering Portfolio</h3>
-      <p>
-        A personal showcase of engineering experience,
-        technical expertise, architecture and
-        selected product work.
-      </p>
-      <p>
-        <code>Next.js</code>
-        <code>Tailwind</code>
-        <code>shadcn/ui</code>
-      </p>
+    <td width="50%" valign="top" align="center">
       <a href="https://www.krishnadevashish.com/">
-        <img src="https://img.shields.io/badge/Live_Website-0D9488?style=flat-square" alt="Live portfolio"/>
+        <img src="./assets/projects/portfolio.svg" alt="Portfolio Project Card" width="100%"/>
       </a>
-      <a href="https://github.com/KrishnaDs007/krishnas_portfolio">
-        <img src="https://img.shields.io/badge/Source-334155?style=flat-square&logo=github" alt="Portfolio source"/>
-      </a>
+      <br/>
+      <sub><a href="https://www.krishnadevashish.com/">Live website</a> · <a href="https://github.com/KrishnaDs007/krishnas_portfolio">Source</a></sub>
     </td>
   </tr>
 </table>
 
-<!-- ==================== TECH STACK ==================== -->
-
 ## 🛠️ Technology Ecosystem
 
 ### Frontend Engineering
-
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,sass,tailwind,materialui&perline=10" alt="Frontend technologies"/>
 </p>
 
 ### Backend & Data
-
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,postgres,mongodb,prisma,graphql&perline=10" alt="Backend technologies"/>
 </p>
 
 ### Developer Experience & Infrastructure
-
 <p>
   <img src="https://skillicons.dev/icons?i=docker,github,githubactions,git,webpack,vite,jest,figma,postman,vercel&perline=10" alt="Engineering tools"/>
 </p>
 
 ### Architecture & Specialized Engineering
-
 ![Micro Frontends](https://img.shields.io/badge/Micro_Frontends-164E63?style=flat-square)
 ![Design Systems](https://img.shields.io/badge/Design_Systems-0D9488?style=flat-square)
 ![Accessibility](https://img.shields.io/badge/Accessibility-2563EB?style=flat-square)
 ![WebSockets](https://img.shields.io/badge/WebSockets-334155?style=flat-square)
 ![AI Engineering](https://img.shields.io/badge/AI_Engineering-6366F1?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG_Workflows-7C3AED?style=flat-square)
+![RAG Workflows](https://img.shields.io/badge/RAG_Workflows-7C3AED?style=flat-square)
 ![OpenAI](https://img.shields.io/badge/OpenAI-111827?style=flat-square&logo=openai)
-
-<!-- ==================== ANALYTICS ==================== -->
 
 ## 📊 Engineering Dashboard
 
 <p align="center">
-  <img width="90%" src="./github-metrics.svg" alt="GitHub engineering metrics"/>
+  <img width="92%" src="./github-metrics.svg" alt="GitHub engineering metrics"/>
 </p>
 
 <table>
@@ -202,9 +141,7 @@ const krishna = {
 
 <p align="center">
   <a href="https://www.krishnadevashish.com/">
-    <img width="85%"
-      src="./metrics-performance.svg"
-      alt="Live Portfolio Performance Metrics"/>
+    <img width="88%" src="./metrics-performance.svg" alt="Live Portfolio Performance Metrics"/>
   </a>
 </p>
 
@@ -217,8 +154,6 @@ const krishna = {
     <img width="100%" alt="Animated contribution journey" src="https://raw.githubusercontent.com/KrishnaDs007/KrishnaDs007/output/github-snake.svg"/>
   </picture>
 </p>
-
-<!-- ==================== ENGINEERING LAB ==================== -->
 
 ## 🔬 Engineering Lab
 
@@ -276,8 +211,6 @@ const krishna = {
 
 </details>
 
-<!-- ==================== CURRENT FOCUS ==================== -->
-
 ## 🌱 Currently Exploring
 
 | Focus Area | Learning & Building |
@@ -288,13 +221,9 @@ const krishna = {
 | Infrastructure | Docker, CI/CD and observability |
 | Leadership | Engineering quality and developer productivity |
 
-<!-- ==================== CONNECT ==================== -->
+## 🤝 Let’s Connect
 
-## 🤝 Let's Connect
-
-I'm interested in meaningful conversations around
-frontend architecture, AI-powered products,
-engineering leadership and developer experience.
+I’m interested in meaningful conversations around frontend architecture, AI-powered products, engineering leadership and developer experience.
 
 <p align="center">
   <a href="https://www.krishnadevashish.com/">Portfolio</a> •
@@ -307,8 +236,5 @@ engineering leadership and developer experience.
 </p>
 
 <p align="center">
-  <i>Good engineering is not about writing more code.
-  It is about making complex things simpler.</i>
+  <i>Good engineering is not about writing more code. It is about making complex things simpler.</i>
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=100&section=footer" alt="Footer"/>
