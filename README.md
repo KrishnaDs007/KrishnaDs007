@@ -198,6 +198,16 @@ const krishna = {
   </tr>
 </table>
 
+### 🌐 Portfolio Performance
+
+<p align="center">
+  <a href="https://www.krishnadevashish.com/">
+    <img width="85%"
+      src="./metrics-performance.svg"
+      alt="Live Portfolio Performance Metrics"/>
+  </a>
+</p>
+
 ### 🐍 Contribution Journey
 
 <p align="center">
