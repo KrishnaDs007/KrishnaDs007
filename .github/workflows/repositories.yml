@@ -1,0 +1,49 @@
+name: GitHub Repository Showcase
+on:
+  schedule:
+    - cron: '30 3 * * *' # 09:00 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: repository-showcase
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Test generator
+        run: node --test scripts/generate-repositories.test.mjs
+      - name: Generate repository showcase
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-repositories.mjs
+      - name: Commit only generated showcase
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          if [ -d assets/dynamic ]; then git add -A -- assets/dynamic; fi
+          if git diff --cached --quiet; then echo 'No changes'; exit 0; fi
+          git commit -m 'Update dynamic repository showcase [skip ci]'
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort
+              echo 'Concurrent README changes; rerun workflow.'
+              exit 1
+            fi
+          done
+          exit 1
