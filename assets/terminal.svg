@@ -1,1 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="323" viewBox="0 0 800 323" role="img" aria-label="Developer terminal — experience and engineering focus"><title>Developer terminal — experience and engineering focus</title><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1526"/><stop offset="1" stop-color="#142b38"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".06"/></pattern><style>@media(prefers-reduced-motion: reduce){.motion{display:none}}</style></defs><rect x="1" y="1" width="798" height="321" rx="18" fill="url(#bg)" stroke="#355064"/><rect x="2" y="2" width="796" height="319" rx="17" fill="url(#grid)"/><rect x="1" y="1" width="798" height="47" rx="16" fill="#192739"/><circle cx="25" cy="24" r="5" fill="#fb7185"/><circle cx="44" cy="24" r="5" fill="#fbbf24"/><circle cx="63" cy="24" r="5" fill="#34d399"/><text x="400" y="31" font-family="monospace" font-size="19" font-weight="400" fill="#cbd5e1" text-anchor="middle">krishna@engineering</text><text x="28" y="82" font-family="monospace" font-size="22" font-weight="600" fill="#5eead4" text-anchor="start">$ whoami</text><text x="28" y="114" font-family="monospace" font-size="25" font-weight="400" fill="#e2e8f0" text-anchor="start">Senior Frontend Engineer · 9+ years</text><text x="28" y="160" font-family="monospace" font-size="22" font-weight="600" fill="#5eead4" text-anchor="start">$ engineering --focus</text><text x="28" y="192" font-family="monospace" font-size="25" font-weight="400" fill="#e2e8f0" text-anchor="start">Architecture · Design Systems · AI</text><text x="28" y="238" font-family="monospace" font-size="22" font-weight="600" fill="#5eead4" text-anchor="start">$ git status</text><text x="28" y="270" font-family="monospace" font-size="25" font-weight="400" fill="#e2e8f0" text-anchor="start">Building products that matter.</text><rect class="motion" x="29" y="287" width="13" height="19" rx="2" fill="#5eead4"><animate attributeName="opacity" values="1;1;0;0;1" dur="2s" repeatCount="indefinite"/></rect></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Animated developer terminal for Krishna Devashish</title>
+  <desc id="desc">A dark terminal card with animated command output summarizing Krishna Devashish's experience, focus areas and projects.</desc>
+  <defs>
+    <linearGradient id="termbg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08111E"/>
+      <stop offset="100%" stop-color="#0A1B2B"/>
+    </linearGradient>
+    <linearGradient id="termline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style><![CDATA[
+      .title { font: 700 18px 'Segoe UI', Inter, Arial, sans-serif; fill: #DCEFFF; }
+      .mono { font: 600 24px 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .monoSmall { font: 500 17px 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .prompt { fill: #6EE7B7; }
+      .output { fill: #E7F3FF; }
+      .accent { fill: #7DD3FC; }
+      .dim { fill: #8CA8C2; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      .line1 { animation: fadeIn 12s infinite; }
+      .line2 { animation: fadeIn 12s infinite 1.4s; opacity:1; }
+      .line3 { animation: fadeIn 12s infinite 2.8s; opacity:1; }
+      .line4 { animation: fadeIn 12s infinite 4.2s; opacity:1; }
+      .line5 { animation: fadeIn 12s infinite 5.6s; opacity:1; }
+      .line6 { animation: fadeIn 12s infinite 7s; opacity:1; }
+      .line7 { animation: fadeIn 12s infinite 8.4s; opacity:1; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes fadeIn {
+        0% { opacity: 0; }
+        5% { opacity: 1; }
+        100% { opacity: 1; }
+      }
+    ]]></style>
+  </defs>
+  <rect width="1600" height="520" rx="24" fill="url(#termbg)"/>
+  <rect x="24" y="24" width="1552" height="472" rx="18" fill="#07111C" stroke="#17324C"/>
+  <rect x="24" y="24" width="1552" height="56" rx="18" fill="#0B1A2A"/>
+  <circle cx="58" cy="52" r="8" fill="#FB7185"/>
+  <circle cx="84" cy="52" r="8" fill="#FBBF24"/>
+  <circle cx="110" cy="52" r="8" fill="#34D399"/>
+  <text x="140" y="58" class="title">krishna@engineering — terminal showcase</text>
+  <rect x="24" y="78" width="1552" height="2" fill="url(#termline)"/>
+
+  <g transform="translate(52,126)">
+    <g class="line1">
+      <text x="0" y="0" class="mono prompt">$ whoami</text>
+      <text x="180" y="0" class="mono output">Krishna Devashish</text>
+    </g>
+    <g class="line2">
+      <text x="0" y="58" class="mono prompt">$ cat role.txt</text>
+      <text x="250" y="58" class="mono output">Senior Frontend Engineer · 9+ years</text>
+    </g>
+    <g class="line3">
+      <text x="0" y="116" class="mono prompt">$ ls expertise/</text>
+      <text x="270" y="116" class="mono output">architecture · design systems · AI</text>
+    </g>
+    <g class="line4">
+      <text x="0" y="174" class="mono prompt">$ ls expertise/ --more</text>
+      <text x="340" y="174" class="mono output">micro-frontends · performance · a11y</text>
+    </g>
+    <g class="line5">
+      <text x="0" y="232" class="mono prompt">$ ls products/</text>
+      <text x="250" y="232" class="mono output">Radeion · Expenzo · DSA · Portfolio</text>
+    </g>
+    <g class="line6">
+      <text x="0" y="290" class="mono prompt">$ cat current-focus.md</text>
+      <text x="360" y="290" class="mono output">AI agents · FastAPI · PostgreSQL</text>
+    </g>
+    <g class="line7">
+      <text x="0" y="348" class="mono prompt">$ git status</text>
+      <text x="210" y="348" class="mono output">building thoughtful systems</text>
+      <text x="640" y="348" class="mono accent cursor">▋</text>
+    </g>
+  </g>
+
+  <g transform="translate(1080,140)">
+    <rect x="0" y="0" width="420" height="250" rx="18" fill="#0B1623" stroke="#17324C"/>
+    <text x="24" y="38" class="monoSmall accent">engineering.json</text>
+    <text x="24" y="76" class="monoSmall dim">{</text>
+    <text x="44" y="110" class="monoSmall output">"stack": "React, Next.js, TS",</text>
+    <text x="44" y="144" class="monoSmall output">"focus": "FE architecture",</text>
+    <text x="44" y="178" class="monoSmall output">"location": "Bengaluru, India",</text>
+    <text x="44" y="212" class="monoSmall output">"interests": "AI + products"</text>
+    <text x="24" y="244" class="monoSmall dim">}</text>
+  </g>
+</svg>
