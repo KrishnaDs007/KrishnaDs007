@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="480" viewBox="0 0 1600 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Krishna Devashish premium GitHub hero banner</title>
+  <desc id="desc">Animated hero banner with a dark gradient background, name, role, focus areas, and subtle motion.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08111f">
+        <animate attributeName="stop-color" values="#08111f;#0a1527;#08111f" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="45%" stop-color="#0b2440">
+        <animate attributeName="stop-color" values="#0b2440;#0f3b52;#0b2440" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0d7a73">
+        <animate attributeName="stop-color" values="#0d7a73;#12a89d;#0d7a73" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style><![CDATA[
+      .small { font: 600 18px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: 0.18em; text-transform: uppercase; }
+      .name { font: 800 64px 'Segoe UI', Inter, Arial, sans-serif; }
+      .role { font: 600 28px 'Segoe UI', Inter, Arial, sans-serif; }
+      .body { font: 500 20px 'Segoe UI', Inter, Arial, sans-serif; }
+      .chipText { font: 700 18px 'Segoe UI', Inter, Arial, sans-serif; }
+      .muted { fill: #D7E6F6; opacity: 0.9; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .floaty { animation: floatY 7s ease-in-out infinite; transform-origin: center; }
+      @keyframes floatY { 0%,100% { transform: translateY(0px);} 50% { transform: translateY(-8px);} }
+    ]]></style>
+  </defs>
+
+  <rect width="1600" height="480" rx="28" fill="url(#bg)"/>
+
+  <g opacity="0.16">
+    <circle cx="1260" cy="110" r="150" fill="#38bdf8" class="floaty"/>
+    <circle cx="1400" cy="340" r="180" fill="#14b8a6" class="floaty" style="animation-delay:-2s"/>
+    <circle cx="170" cy="130" r="120" fill="#1d4ed8" class="floaty" style="animation-delay:-4s"/>
+  </g>
+
+  <g opacity="0.18">
+    <rect x="60" y="56" width="240" height="1.5" fill="#7dd3fc"/>
+    <rect x="60" y="423" width="320" height="1.5" fill="#34d399"/>
+    <rect x="1310" y="56" width="230" height="1.5" fill="#34d399"/>
+    <rect x="1260" y="423" width="280" height="1.5" fill="#7dd3fc"/>
+  </g>
+
+  <text x="120" y="92" class="small" fill="#8ADCFB">Design · Engineer · Scale</text>
+  <text x="120" y="182" class="name" fill="#FFFFFF">Krishna Devashish</text>
+  <text x="120" y="230" class="role" fill="#DFF7FF">Senior Frontend Engineer · Architecture · AI</text>
+  <text x="120" y="274" class="body muted">Building fast, accessible and scalable digital products with React, Next.js, TypeScript and product-focused engineering.</text>
+
+  <g transform="translate(120,314)">
+    <rect x="0" y="0" rx="16" ry="16" width="186" height="44" fill="#0B1E35" stroke="#184A74"/>
+    <text x="18" y="28" class="chipText" fill="#7DD3FC">React / Next.js</text>
+
+    <rect x="202" y="0" rx="16" ry="16" width="176" height="44" fill="#0B1E35" stroke="#145B63"/>
+    <text x="220" y="28" class="chipText" fill="#6EE7B7">TypeScript</text>
+
+    <rect x="394" y="0" rx="16" ry="16" width="206" height="44" fill="#0B1E35" stroke="#3B4D83"/>
+    <text x="412" y="28" class="chipText" fill="#A5B4FC">Micro Frontends</text>
+
+    <rect x="616" y="0" rx="16" ry="16" width="178" height="44" fill="#0B1E35" stroke="#6B3FA8"/>
+    <text x="634" y="28" class="chipText" fill="#D8B4FE">AI Interfaces</text>
+  </g>
+
+  <g transform="translate(1000,110)">
+    <rect x="0" y="0" width="450" height="220" rx="24" fill="#091526" stroke="#16395A"/>
+    <rect x="24" y="24" width="402" height="40" rx="12" fill="#0D2036"/>
+    <circle cx="46" cy="44" r="7" fill="#FB7185"/>
+    <circle cx="68" cy="44" r="7" fill="#FBBF24"/>
+    <circle cx="90" cy="44" r="7" fill="#34D399"/>
+    <text x="118" y="50" class="body" fill="#BFDBFE" font-size="18">krishna@engineering:~</text>
+
+    <text x="34" y="102" class="body" fill="#6EE7B7" font-size="18">$ whoami</text>
+    <text x="148" y="102" class="body" fill="#E5F3FF" font-size="18">Frontend Architect with a product mindset</text>
+
+    <text x="34" y="138" class="body" fill="#6EE7B7" font-size="18">$ stack</text>
+    <text x="148" y="138" class="body" fill="#E5F3FF" font-size="18">React · Next.js · TypeScript · Node.js</text>
+
+    <text x="34" y="174" class="body" fill="#6EE7B7" font-size="18">$ focus</text>
+    <text x="148" y="174" class="body" fill="#E5F3FF" font-size="18">DX · performance · accessibility · AI</text>
+
+    <text x="34" y="210" class="body" fill="#6EE7B7" font-size="18">$ git status</text>
+    <text x="148" y="210" class="body" fill="#E5F3FF" font-size="18">building something meaningful</text>
+    <text x="390" y="210" class="body cursor" fill="#7DD3FC" font-size="18">▋</text>
+  </g>
+
+  <rect x="100" y="388" width="1400" height="3" fill="url(#line)" filter="url(#glow)"/>
+
+  <path d="M0 430 C240 390, 420 460, 680 430 C920 402, 1090 458, 1330 432 C1450 420, 1520 426, 1600 418 V480 H0 Z" fill="#06101B" opacity="0.85">
+    <animate attributeName="d" dur="11s" repeatCount="indefinite"
+      values="M0 430 C240 390, 420 460, 680 430 C920 402, 1090 458, 1330 432 C1450 420, 1520 426, 1600 418 V480 H0 Z;
+              M0 424 C240 448, 420 400, 680 434 C920 466, 1090 410, 1330 438 C1450 444, 1520 424, 1600 426 V480 H0 Z;
+              M0 430 C240 390, 420 460, 680 430 C920 402, 1090 458, 1330 432 C1450 420, 1520 426, 1600 418 V480 H0 Z"/>
+  </path>
+</svg>

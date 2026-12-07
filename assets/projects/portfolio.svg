@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Portfolio project card</title>
+  <desc id="desc">Premium project card for Engineering Portfolio showing description and technology stack.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07111D"/>
+      <stop offset="100%" stop-color="#0A1826"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <style><![CDATA[
+      .overline { font: 700 18px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: .18em; text-transform: uppercase; fill: #95B8D8; }
+      .title { font: 800 58px 'Segoe UI', Inter, Arial, sans-serif; fill: #FFFFFF; }
+      .tagline { font: 700 28px 'Segoe UI', Inter, Arial, sans-serif; fill: #D7EAFB; }
+      .desc { font: 500 26px 'Segoe UI', Inter, Arial, sans-serif; fill: #D7EAFB; }
+      .pill { font: 700 18px 'Segoe UI', Inter, Arial, sans-serif; fill: #D7EAFB; }
+      .cta { font: 800 22px 'Segoe UI', Inter, Arial, sans-serif; fill: #FFFFFF; }
+      .statLabel { font: 600 18px 'Segoe UI', Inter, Arial, sans-serif; fill: #9FC7E2; text-transform: uppercase; letter-spacing: .12em; }
+      .statValue { font: 700 28px 'Segoe UI', Inter, Arial, sans-serif; fill: #F5FBFF; }
+    ]]></style>
+  </defs>
+
+  <rect width="1280" height="640" rx="28" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1232" height="592" rx="24" fill="#07111C" stroke="#18314A"/>
+  <path d="M0 520 C180 470, 380 580, 640 530 C860 488, 1010 565, 1280 520 V640 H0 Z" fill="url(#acc)" opacity="0.12"/>
+  <circle cx="1080" cy="144" r="110" fill="url(#acc)" opacity="0.20"/>
+  <circle cx="1128" cy="182" r="58" fill="url(#acc)" opacity="0.22"/>
+
+  <text x="48" y="84" class="overline">Featured Product</text>
+  <text x="48" y="162" class="title">🌐 Engineering Portfolio</text>
+  <text x="48" y="214" class="tagline">Personal brand meets engineering depth</text>
+  <text x="48" y="284" class="desc">A polished portfolio showcasing frontend architecture, project work, technical depth and product-oriented engineering thinking.</text>
+
+  <rect x="48" y="392" width="94" height="40" rx="12" fill="#101C2B" stroke="#223B55"/><text x="66" y="418" class="pill">Next.js</text><rect x="158" y="392" width="104" height="40" rx="12" fill="#101C2B" stroke="#223B55"/><text x="176" y="418" class="pill">Tailwind</text><rect x="278" y="392" width="114" height="40" rx="12" fill="#101C2B" stroke="#223B55"/><text x="296" y="418" class="pill">shadcn/ui</text><rect x="408" y="392" width="90" height="40" rx="12" fill="#101C2B" stroke="#223B55"/><text x="426" y="418" class="pill">UI</text>
+
+  <g transform="translate(48,490)">
+    <rect x="0" y="0" width="280" height="68" rx="18" fill="url(#acc)"/>
+    <text x="32" y="43" class="cta">Visit website</text>
+    <path d="M220 34 H244 M234 24 L244 34 L234 44" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(864,358)">
+    <rect x="0" y="0" width="320" height="166" rx="18" fill="#0B1725" stroke="#1D3954"/>
+    <text x="26" y="40" class="statLabel">Focus</text>
+    <text x="26" y="76" class="statValue">Product-centric engineering</text>
+    <text x="26" y="114" class="statLabel">Strength</text>
+    <text x="26" y="148" class="statValue">Scalable user experience</text>
+  </g>
+</svg>
