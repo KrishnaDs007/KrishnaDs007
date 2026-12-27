@@ -1,53 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Expenzo project card</title>
-  <desc id="desc">Premium project card for Expenzo showing description and technology stack.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#07111D"/>
-      <stop offset="100%" stop-color="#0A1826"/>
-    </linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#6366F1"/>
-    </linearGradient>
-    <style><![CDATA[
-      .overline { font: 700 18px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: .18em; text-transform: uppercase; fill: #95B8D8; }
-      .title { font: 800 58px 'Segoe UI', Inter, Arial, sans-serif; fill: #FFFFFF; }
-      .tagline { font: 700 33px 'Segoe UI', Inter, Arial, sans-serif; fill: #D7EAFB; }
-      .desc { font: 500 36px 'Segoe UI', Inter, Arial, sans-serif; fill: #D7EAFB; }
-      .pill { font: 700 24px 'Segoe UI', Inter, Arial, sans-serif; fill: #D7EAFB; }
-      .cta { font: 800 26px 'Segoe UI', Inter, Arial, sans-serif; fill: #FFFFFF; }
-      .statLabel { font: 600 18px 'Segoe UI', Inter, Arial, sans-serif; fill: #9FC7E2; text-transform: uppercase; letter-spacing: .12em; }
-      .statValue { font: 700 25px 'Segoe UI', Inter, Arial, sans-serif; fill: #F5FBFF; }
-    ]]></style>
-  </defs>
-
-  <rect width="1280" height="640" rx="28" fill="url(#bg)"/>
-  <rect x="24" y="24" width="1232" height="592" rx="24" fill="#07111C" stroke="#18314A"/>
-  <path d="M0 520 C180 470, 380 580, 640 530 C860 488, 1010 565, 1280 520 V640 H0 Z" fill="url(#acc)" opacity="0.12"/>
-  <circle cx="1080" cy="144" r="110" fill="url(#acc)" opacity="0.20"/>
-  <circle cx="1128" cy="182" r="58" fill="url(#acc)" opacity="0.22"/>
-
-  <text x="48" y="84" class="overline">Featured Product</text>
-  <text x="48" y="162" class="title">💰 Expenzo</text>
-  <text x="48" y="214" class="tagline">Expense intelligence with modern UX</text>
-  <text x="48" y="278" class="desc">Manage expenses, track transactions and split bills</text>
-  <text x="48" y="325" class="desc">with analytics and AI-assisted workflows.</text>
-
-  <rect x="48" y="392" width="137" height="44" rx="12" fill="#101C2B" stroke="#223B55"/><text x="66" y="421" class="pill">Next.js</text><rect x="197" y="392" width="185" height="44" rx="12" fill="#101C2B" stroke="#223B55"/><text x="215" y="421" class="pill">TypeScript</text><rect x="394" y="392" width="166" height="44" rx="12" fill="#101C2B" stroke="#223B55"/><text x="412" y="421" class="pill">Analytics</text><rect x="572" y="392" width="70" height="44" rx="12" fill="#101C2B" stroke="#223B55"/><text x="590" y="421" class="pill">AI</text>
-
-  <g transform="translate(48,490)">
-    <rect x="0" y="0" width="330" height="68" rx="18" fill="url(#acc)"/>
-    <text x="32" y="43" class="cta">Explore project</text>
-    <path d="M270 34 H294 M284 24 L294 34 L284 44" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-
-  <g transform="translate(864,358)">
-    <rect x="0" y="0" width="320" height="166" rx="18" fill="#0B1725" stroke="#1D3954"/>
-    <text x="26" y="40" class="statLabel">Focus</text>
-    <text x="26" y="76" class="statValue">Product engineering</text>
-    <text x="26" y="114" class="statLabel">Strength</text>
-    <text x="26" y="148" class="statValue">Scalable UX</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" role="img" aria-labelledby="title desc">
+<title id="title">Expenzo</title><desc id="desc">Expense tracking and bill splitting. Analytics and AI-assisted workflows</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#0e293b"/></linearGradient></defs>
+<rect x="1" y="1" width="638" height="198" rx="16" fill="url(#bg)" stroke="#29465c"/>
+<rect x="1" y="14" width="4" height="172" rx="2" fill="#34d399"/>
+<circle cx="585" cy="42" r="26" fill="#34d399" opacity=".12"/>
+<g transform="translate(585 42)" stroke="#34d399" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-15" y="-11" width="30" height="23" rx="4"/><path d="M-15-5h30M4 2h11M7 6h3"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="48" font-size="32" font-weight="700" fill="#f8fafc">Expenzo</text>
+<text x="24" y="86" font-size="23" fill="#d7eafb">Expense tracking and bill splitting</text>
+<text x="24" y="116" font-size="23" fill="#d7eafb">Analytics and AI-assisted workflows</text>
+<path d="M24 139H616" stroke="#29465c"/>
+<text x="24" y="171" font-size="21" fill="#bfe2f5">Next.js · TypeScript · Analytics</text>
+<path d="M590 165h18m-7-7 7 7-7 7" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g></svg>
