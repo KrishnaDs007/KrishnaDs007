@@ -25,20 +25,41 @@ const width = s=>Array.from(s).reduce((n,c)=>n+units(c),0);
 function shorten(s, max){s=clean(s);if(width(s)<=max)return s;let out='';for(const c of s){if(width(out+c+'…')>max)break;out+=c;}return out.trimEnd()+'…';}
 function wrap(s,max){const lines=[];let line='';for(const word of clean(s).split(' ')){if(!word)continue;const w=shorten(word,max);if(line&&width(line+' '+w)>max){lines.push(line);line=w;}else line+=(line?' ':'')+w;}if(line)lines.push(line);if(lines.length>2) return [lines[0],shorten(lines.slice(1).join(' '),max)];return lines;}
 const accents=['#38bdf8','#34d399','#a5b4fc','#fbbf24'];
-export function card(r){const accent=accents[Math.abs(Number(r.id)||0)%accents.length];const name=shorten(r.name,17);const lines=wrap(r.description||'Explore the repository for project details.',22);const language=shorten(r.language||'Not specified',13);return `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="290" viewBox="0 0 640 290" role="img" aria-labelledby="title desc">
+export function card(r) {
+  const accent=accents[Math.abs(Number(r.id)||0)%accents.length];
+  const name=shorten(r.name,16);
+  const lines=wrap(r.description||'Explore the repository for project details.',25);
+  const language=shorten(r.language||'Not specified',20);
+  const stars=Math.max(0,Math.min(999999999,Number(r.stargazers_count)||0));
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" role="img" aria-labelledby="title desc">
 <title id="title">${esc(r.name)}</title><desc id="desc">${esc(r.description||'GitHub repository')}</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#0e293b"/></linearGradient><linearGradient id="accent"><stop stop-color="${accent}"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs>
-<rect x="1" y="1" width="638" height="288" rx="18" fill="url(#bg)" stroke="#29465c"/><circle cx="589" cy="38" r="25" fill="${accent}" opacity=".12"/><circle cx="589" cy="38" r="14" fill="${accent}" opacity=".16"/>
-<g font-family="Arial, sans-serif"><text x="24" y="38" font-size="19" font-weight="bold" fill="${accent}">PUBLIC REPOSITORY</text>
-<text x="24" y="82" font-size="32" font-weight="bold" fill="#f8fafc">${esc(name)}</text>
-${lines.map((l,i)=>`<text x="24" y="122" dy="${i*31}" font-size="24" fill="#d7eafb">${esc(l)}</text>`).join('\n')}
-<rect x="24" y="181" width="288" height="37" rx="10" fill="#14283b"/><text x="36" y="206" font-size="21" fill="#bfe2f5">${esc(language)}</text>
-<text x="340" y="206" font-size="20" fill="#bfe2f5">Stars: ${Math.max(0,Math.min(999999999,Number(r.stargazers_count)||0))}</text>
-<path d="M24 233H616" stroke="#29465c"/><text x="24" y="267" font-size="24" font-weight="bold" fill="${accent}">Explore repository →</text></g></svg>\n`;}
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#0e293b"/></linearGradient></defs>
+<rect x="1" y="1" width="638" height="198" rx="16" fill="url(#bg)" stroke="#29465c"/>
+<rect x="1" y="14" width="4" height="172" rx="2" fill="${accent}"/>
+<circle cx="585" cy="42" r="26" fill="${accent}" opacity=".12"/>
+<g transform="translate(585 42)" fill="none" stroke="${accent}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-12" y="-14" width="23" height="28" rx="3"/><path d="M-6-14v28M-12 7h23M0-6h6"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="48" font-size="32" font-weight="700" fill="#f8fafc">${esc(name)}</text>
+${lines.map((l,i)=>`<text x="24" y="${86+i*30}" font-size="23" fill="#d7eafb">${esc(l)}</text>`).join('\n')}
+<path d="M24 139H616" stroke="#29465c"/>
+<text x="24" y="171" font-size="21" fill="#bfe2f5">${esc(language)}</text>
+<text x="380" y="171" font-size="21" fill="#bfe2f5">Stars: ${stars}</text>
+<path d="M590 165h18m-7-7 7 7-7 7" stroke="${accent}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g></svg>\n`;
+}
 const url = r=>`https://github.com/${OWNER}/${encodeURIComponent(r.name)}`;
 const file = r=>`repo-${r.id}.svg`;
-function grid(repos){if(!repos.length)return '<p>No matching repositories yet.</p>';return '<table>\n'+Array.from({length:Math.ceil(repos.length/2)},(_,i)=>'<tr>\n'+repos.slice(i*2,i*2+2).map(r=>`<td width="50%" valign="top"><a href="${url(r)}"><img width="100%" src="./assets/dynamic/${file(r)}" alt="${esc(r.name)} — ${esc(r.description||'GitHub repository')}"/></a><br/><a href="${url(r)}">${esc(r.name)}</a></td>`).join('\n')+(repos.length%2&&i===Math.floor(repos.length/2)?'\n<td width="50%"></td>':'')+'\n</tr>').join('\n')+'\n</table>';}
-export function section(groups){return [START,'## 🧭 More projects — auto-updated','### Project showcase',grid(groups.featured),'### Recently building',grid(groups.recent),'<details>','<summary><b>Experiments &amp; learning repositories</b></summary>','',groups.lab.length?'<ul>\n'+groups.lab.map(r=>`<li><a href="${url(r)}">${esc(r.name)}</a> — ${esc(shorten(r.description||r.language||'Repository',65))}</li>`).join('\n')+'\n</ul>':'No matching repositories yet.','','</details>','',`[Explore all repositories](https://github.com/${OWNER}?tab=repositories)`,'',END].join('\n\n');}
+function grid(repos) {
+  return repos.map(r=>`<p align="center"><a href="${url(r)}"><img width="640" src="./assets/dynamic/${file(r)}" alt="${esc(r.name)} — ${esc(r.description||'GitHub repository')}"/></a></p>\n\n<p align="center"><a href="${url(r)}">${esc(r.name)}</a></p>`).join('\n\n');
+}
+export function section(groups) {
+  const blocks=[START,'## More projects'];
+  if(groups.featured.length) blocks.push('**Project showcase**',grid(groups.featured));
+  if(groups.recent.length) blocks.push('**Recently building**',grid(groups.recent));
+  if(groups.lab.length) blocks.push('<details>\n<summary><b>Experiments &amp; learning repositories</b></summary>\n\n<ul>\n'+groups.lab.map(r=>`<li><a href="${url(r)}">${esc(r.name)}</a> — ${esc(shorten(r.description||r.language||'Repository',65))}</li>`).join('\n')+'\n</ul>\n\n</details>');
+  blocks.push(`[Explore all repositories](https://github.com/${OWNER}?tab=repositories)`,END);
+  return blocks.join('\n\n');
+}
 export function insert(readme, block){const a=readme.indexOf(START),b=readme.indexOf(END);if(a!==-1||b!==-1){if(a<0||b<a||readme.indexOf(START,a+1)!==-1||readme.indexOf(END,b+1)!==-1)throw Error('Invalid or duplicate README markers; refusing to modify.');return readme.slice(0,a)+block+readme.slice(b+END.length);}const anchors=[...readme.matchAll(/^## .*Technology Ecosystem\s*$/gim)];if(anchors.length!==1)throw Error('Technology Ecosystem heading missing or ambiguous. Insert both markers manually.');const i=anchors[0].index;return readme.slice(0,i)+block+'\n\n'+readme.slice(i);}
 async function fetchRepos(){const all=[];for(let page=1;page<=100;page++){const response=await fetch(`https://api.github.com/users/${OWNER}/repos?type=owner&sort=pushed&direction=desc&per_page=100&page=${page}`,{headers:{Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'profile-repository-generator',...(process.env.GITHUB_TOKEN?{Authorization:`Bearer ${process.env.GITHUB_TOKEN}`}:{})},signal:AbortSignal.timeout(30000)});if(!response.ok)throw Error(`GitHub API returned ${response.status}; existing output preserved.`);const data=await response.json();if(!Array.isArray(data))throw Error('Invalid API response');all.push(...data);if(data.length<100)return all;}throw Error('Pagination limit reached; refusing partial output');}
 export async function run(root,repos){const readmePath=path.join(root,'README.md');const readme=await fs.readFile(readmePath,'utf8');const groups=select(repos);const selected=[...groups.featured,...groups.recent];if(selected.some(r=>!Number.isSafeInteger(r.id)||r.id<=0))throw Error('Invalid repo ID');const block=section(groups);const updated=insert(readme,block);const dir=path.join(root,'assets','dynamic');await fs.mkdir(dir,{recursive:true});const keep=new Set(selected.map(file));for(const r of selected)await fs.writeFile(path.join(dir,file(r)),card(r));for(const entry of await fs.readdir(dir,{withFileTypes:true}))if(entry.isFile()&&/^repo-\d+\.svg$/.test(entry.name)&&!keep.has(entry.name))await fs.unlink(path.join(dir,entry.name));if(updated!==readme)await fs.writeFile(readmePath,updated);console.log(`Showcase: ${groups.featured.length}; recent: ${groups.recent.length}; lab: ${groups.lab.length}`);}

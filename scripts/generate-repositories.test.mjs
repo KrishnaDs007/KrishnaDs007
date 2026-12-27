@@ -10,3 +10,18 @@ test('filters, precedence and no duplicate cards',()=>{const g=select(data);asse
 test('insertion preserves existing content and is idempotent',()=>{const original='# Profile\n\nExisting assets\n\n## 🛠️ Technology Ecosystem\n\nOther content\n';const block=section(select(data));const result=insert(original,block);assert.equal(insert(result,block),result);assert.equal(result.replace(block+'\n\n',''),original);assert.throws(()=>insert(START+'\n',block));assert.throws(()=>insert('# Unknown',block));});
 test('SVG escapes untrusted content',()=>{const s=card(repo(1,'test',[],{description:'<script> & "text"'}));assert.ok(s.includes('&lt;script&gt; &amp;'));assert.ok(!s.includes('<script>'));});
 test('generation removes stale generated files only',async()=>{const root=await fs.mkdtemp(path.join(os.tmpdir(),'profile-test-'));try{await fs.writeFile(path.join(root,'README.md'),'# Profile\n\n## Technology Ecosystem\n');await fs.mkdir(path.join(root,'assets','dynamic'),{recursive:true});await fs.writeFile(path.join(root,'assets','dynamic','repo-999.svg'),'old');await fs.writeFile(path.join(root,'assets','dynamic','keep.txt'),'keep');await fs.writeFile(path.join(root,'assets','hero.svg'),'original');await run(root,data);const first=await fs.readFile(path.join(root,'README.md'),'utf8');await run(root,data);assert.equal(await fs.readFile(path.join(root,'README.md'),'utf8'),first);assert.equal(await fs.readFile(path.join(root,'assets','hero.svg'),'utf8'),'original');assert.deepEqual((await fs.readdir(path.join(root,'assets','dynamic'))).sort(),['keep.txt','repo-1.svg','repo-10.svg','repo-2.svg']);}finally{await fs.rm(root,{recursive:true,force:true});}});
+
+test('presentation uses readable cards and omits empty groups',()=>{
+  const empty=section({featured:[],recent:[],lab:[]});
+  assert.ok(empty.includes('## More projects'));
+  assert.ok(!empty.includes('No matching repositories'));
+  assert.ok(!empty.includes('Project showcase'));
+  assert.ok(!empty.includes('Recently building'));
+  assert.ok(!empty.includes('<details>'));
+  const block=section(select(data));
+  assert.ok(block.includes('width="640"'));
+  assert.ok(!block.includes('<table>'));
+  assert.ok(block.includes('**Recently building**'));
+  assert.ok(block.includes('Experiments &amp; learning repositories'));
+  assert.ok(card(data[0]).includes('viewBox="0 0 640 200"'));
+});

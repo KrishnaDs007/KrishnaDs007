@@ -1,192 +1,129 @@
 # Krishna Devashish
 
 <p align="center">
-  <img src="./assets/hero.svg" alt="Krishna Devashish Hero Banner" width="100%"/>
+  <img src="./assets/hero.svg" alt="Krishna Devashish — Senior Frontend Engineer" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Animated developer terminal" width="100%"/>
+  <a href="https://www.krishnadevashish.com/"><img height="24" src="https://img.shields.io/badge/Portfolio-0D9488?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mrkd007/"><img height="24" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:contact@krishnadevashish.com"><img height="24" src="https://img.shields.io/badge/Email-334155?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+  <a href="https://www.radeion.ai/"><img height="24" src="https://img.shields.io/badge/Radeion-6366F1?style=flat-square" alt="Radeion"/></a>
 </p>
+
+## About me
+
+I'm a **Senior Frontend Engineer with 9+ years of experience**, based in Bengaluru, India. I build fast, scalable and accessible products, with a focus on frontend architecture, design systems, developer experience and AI-powered interfaces.
+
+I enjoy simplifying complex requirements, designing reusable systems and delivering thoughtful product experiences.
 
 <p align="center">
-  <a href="https://www.krishnadevashish.com/">
-    <img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/mrkd007/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:contact@krishnadevashish.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.radeion.ai/">
-    <img src="https://img.shields.io/badge/Radeion-6366F1?style=for-the-badge&logoColor=white" alt="Radeion"/>
-  </a>
+  <img src="./assets/terminal.svg" alt="Developer terminal: frontend architecture, design systems, performance, AI interfaces and full-stack engineering" width="640"/>
 </p>
 
-## 👨‍💻 Behind the Code
+## Featured products &amp; projects
 
-I’m a **Senior Frontend Engineer with 9+ years of experience** building fast, scalable, accessible and thoughtfully engineered digital products.
+<p align="center"><a href="https://www.radeion.ai/"><img width="640" src="./assets/projects/radeion.svg" alt="Radeion — AI-powered product ecosystem across frontend, backend and browser extensions."/></a></p>
 
-I work at the intersection of **frontend architecture, design systems, developer experience, performance engineering and AI-powered product interfaces**.
+<p align="center"><a href="https://www.radeion.ai/">Live website</a> · <a href="https://github.com/radeion/rad-website">Source</a> · <a href="https://github.com/KrishnaDs007/radeion-backend">Backend</a> · <a href="https://github.com/KrishnaDs007/radeion-extension">Extension</a></p>
 
-I enjoy simplifying complex requirements, designing reusable systems and building products that make a meaningful difference.
+<p align="center"><a href="https://github.com/KrishnaDs007/expenzo"><img width="640" src="./assets/projects/expenzo.svg" alt="Expenzo — Expense tracking, bill splitting and analytics."/></a></p>
 
-```ts
-const krishna = {
-  location: "Bengaluru, India",
-  role: "Senior Frontend Engineer",
-  experience: "9+ years",
+<p align="center"><a href="https://github.com/KrishnaDs007/expenzo">Expenzo repository</a></p>
 
-  specializations: [
-    "Frontend Architecture",
-    "Micro Frontends",
-    "Design Systems",
-    "Performance Engineering",
-    "AI-Powered Interfaces",
-    "Real-Time Applications"
-  ],
+<p align="center"><a href="https://github.com/KrishnaDs007/dsa-vidualiser"><img width="640" src="./assets/projects/dsa-visualizer.svg" alt="DSA Visualizer — Interactive, step-by-step data structure and algorithm visualizations."/></a></p>
 
-  currentlyExploring: [
-    "AI Agents & RAG",
-    "Full-Stack System Design",
-    "Python & FastAPI",
-    "Scalable Backend Systems"
-  ],
+<p align="center"><a href="https://github.com/KrishnaDs007/dsa-vidualiser">DSA Visualizer repository</a></p>
 
-  philosophy: "Build for people. Engineer for scale."
-};
-```
+<p align="center"><a href="https://www.krishnadevashish.com/"><img width="640" src="./assets/projects/portfolio.svg" alt="Engineering Portfolio — Selected engineering work, architecture and technical expertise."/></a></p>
 
-## 🚀 Featured Products & Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://www.radeion.ai/">
-        <img src="./assets/projects/radeion.svg" alt="Radeion Project Card" width="100%"/>
-      </a>
-      <br/>
-      <sub><a href="https://github.com/KrishnaDs007/radeion">Source</a> · <a href="https://github.com/KrishnaDs007/radeion-backend">Backend</a> · <a href="https://github.com/KrishnaDs007/radeion-extension">Extension</a></sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/KrishnaDs007/expenzo">
-        <img src="./assets/projects/expenzo.svg" alt="Expenzo Project Card" width="100%"/>
-      </a>
-      <br/>
-      <sub><a href="https://github.com/KrishnaDs007/expenzo">Explore repository</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/KrishnaDs007/dsa-vidualiser">
-        <img src="./assets/projects/dsa-visualizer.svg" alt="DSA Visualizer Project Card" width="100%"/>
-      </a>
-      <br/>
-      <sub><a href="https://github.com/KrishnaDs007/dsa-vidualiser">Explore repository</a></sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://www.krishnadevashish.com/">
-        <img src="./assets/projects/portfolio.svg" alt="Portfolio Project Card" width="100%"/>
-      </a>
-      <br/>
-      <sub><a href="https://www.krishnadevashish.com/">Live website</a> · <a href="https://github.com/KrishnaDs007/krishnas_portfolio">Source</a></sub>
-    </td>
-  </tr>
-</table>
+<p align="center"><a href="https://www.krishnadevashish.com/">Live website</a> · <a href="https://github.com/KrishnaDs007/krishnas_portfolio">Source</a></p>
 
 <!-- DYNAMIC-REPOSITORIES:START -->
 
-## 🧭 More projects — auto-updated
+## More projects
 
-### Project showcase
+**Recently building**
 
-<p>No matching repositories yet.</p>
+<p align="center"><a href="https://github.com/KrishnaDs007/flowengine-studio"><img width="640" src="./assets/dynamic/repo-1488612127.svg" alt="flowengine-studio — Full-stack, developer-first workflow automation and AI orchestration platform with a visual editor, durable execution engine and real-time monitoring."/></a></p>
 
-### Recently building
+<p align="center"><a href="https://github.com/KrishnaDs007/flowengine-studio">flowengine-studio</a></p>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/KrishnaDs007/flowengine-studio"><img width="100%" src="./assets/dynamic/repo-1488612127.svg" alt="flowengine-studio — Full-stack, developer-first workflow automation and AI orchestration platform with a visual editor, durable execution engine and real-time monitoring."/></a><br/><a href="https://github.com/KrishnaDs007/flowengine-studio">flowengine-studio</a></td>
-<td width="50%" valign="top"><a href="https://github.com/KrishnaDs007/time_n_counter"><img width="100%" src="./assets/dynamic/repo-1146646382.svg" alt="time_n_counter — This project is for simple timer, countdown and clock"/></a><br/><a href="https://github.com/KrishnaDs007/time_n_counter">time_n_counter</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/KrishnaDs007/paymatch"><img width="100%" src="./assets/dynamic/repo-1303868869.svg" alt="paymatch — PayMatch is a revenue reconciliation dashboard that compares order records with payment processor transactions, identifies mismatches, and explains what needs attention."/></a><br/><a href="https://github.com/KrishnaDs007/paymatch">paymatch</a></td>
-<td width="50%" valign="top"><a href="https://github.com/KrishnaDs007/learning"><img width="100%" src="./assets/dynamic/repo-1286139127.svg" alt="learning — This will keep track of my learning on different small projects for learning"/></a><br/><a href="https://github.com/KrishnaDs007/learning">learning</a></td>
-</tr>
-</table>
+<p align="center"><a href="https://github.com/KrishnaDs007/time_n_counter"><img width="640" src="./assets/dynamic/repo-1146646382.svg" alt="time_n_counter — This project is for simple timer, countdown and clock"/></a></p>
 
-<details>
+<p align="center"><a href="https://github.com/KrishnaDs007/time_n_counter">time_n_counter</a></p>
 
-<summary><b>Experiments &amp; learning repositories</b></summary>
+<p align="center"><a href="https://github.com/KrishnaDs007/paymatch"><img width="640" src="./assets/dynamic/repo-1303868869.svg" alt="paymatch — PayMatch is a revenue reconciliation dashboard that compares order records with payment processor transactions, identifies mismatches, and explains what needs attention."/></a></p>
 
+<p align="center"><a href="https://github.com/KrishnaDs007/paymatch">paymatch</a></p>
 
+<p align="center"><a href="https://github.com/KrishnaDs007/learning"><img width="640" src="./assets/dynamic/repo-1286139127.svg" alt="learning — This will keep track of my learning on different small projects for learning"/></a></p>
 
-No matching repositories yet.
-
-
-
-</details>
-
-
+<p align="center"><a href="https://github.com/KrishnaDs007/learning">learning</a></p>
 
 [Explore all repositories](https://github.com/KrishnaDs007?tab=repositories)
 
-
-
 <!-- DYNAMIC-REPOSITORIES:END -->
 
-## 🛠️ Technology Ecosystem
+## Technology Ecosystem
 
-### Frontend Engineering
+**Frontend engineering**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,sass,tailwind,materialui&perline=10" alt="Frontend technologies"/>
+  <img height="42" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux&amp;perline=5" alt="React, Next.js, TypeScript, JavaScript, Redux"/>
+  <img height="42" src="https://skillicons.dev/icons?i=html,css,sass,tailwind,materialui&amp;perline=5" alt="HTML, CSS, Sass, Tailwind CSS, Material UI"/>
 </p>
 
-### Backend & Data
+**Backend &amp; data**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,postgres,mongodb,prisma,graphql&perline=10" alt="Backend technologies"/>
+  <img height="42" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi&amp;perline=4" alt="Node.js, Express, Python, FastAPI"/>
+  <img height="42" src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,graphql&amp;perline=4" alt="PostgreSQL, MongoDB, Prisma, GraphQL"/>
 </p>
 
-### Developer Experience & Infrastructure
+**Developer experience &amp; infrastructure**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,github,githubactions,git,webpack,vite,jest,figma,postman,vercel&perline=10" alt="Engineering tools"/>
+  <img height="42" src="https://skillicons.dev/icons?i=docker,github,githubactions,git,webpack&amp;perline=5" alt="Docker, GitHub, GitHub Actions, Git, Webpack"/>
+  <img height="42" src="https://skillicons.dev/icons?i=vite,jest,figma,postman,vercel&amp;perline=5" alt="Vite, Jest, Figma, Postman, Vercel"/>
 </p>
 
-### Architecture & Specialized Engineering
-![Micro Frontends](https://img.shields.io/badge/Micro_Frontends-164E63?style=flat-square)
-![Design Systems](https://img.shields.io/badge/Design_Systems-0D9488?style=flat-square)
-![Accessibility](https://img.shields.io/badge/Accessibility-2563EB?style=flat-square)
-![WebSockets](https://img.shields.io/badge/WebSockets-334155?style=flat-square)
-![AI Engineering](https://img.shields.io/badge/AI_Engineering-6366F1?style=flat-square)
-![RAG Workflows](https://img.shields.io/badge/RAG_Workflows-7C3AED?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-111827?style=flat-square&logo=openai)
+## Engineering expertise
 
-## 📊 Engineering Dashboard
+- **Frontend architecture:** micro frontends, module federation, design systems, scalable component architecture, state management, SSR and Core Web Vitals.
+- **AI interfaces:** streaming LLM experiences, RAG, agent orchestration, prompt evaluation, guardrails and PII protection.
+- **Full-stack &amp; real-time:** REST APIs, WebSockets, SSE, Node.js, Python and PostgreSQL.
+- **Quality &amp; developer experience:** accessibility, automated testing, CI/CD, monitoring and maintainable tooling.
 
-<p align="center">
-  <img width="92%" src="./github-metrics.svg" alt="GitHub engineering metrics"/>
-</p>
+## Currently exploring
 
-<table>
-  <tr>
-    <td width="50%" valign="middle">
-      <img width="100%" src="./metrics-languages.svg" alt="Programming language analytics"/>
-    </td>
-    <td width="50%" valign="middle">
-      <img width="100%" src="./metrics-calendar.svg" alt="3D contribution calendar"/>
-    </td>
-  </tr>
-</table>
+| Focus area | Learning &amp; building |
+| :--- | :--- |
+| AI engineering | Agents, RAG and intelligent products |
+| Architecture | Advanced frontend and full-stack system design |
+| Backend | Node.js, Python, FastAPI and PostgreSQL |
+| Infrastructure | Docker, CI/CD and observability |
+| Leadership | Engineering quality and developer productivity |
 
-### 🌐 Portfolio Performance
+## Engineering dashboard
 
-<p align="center">
-  <a href="https://www.krishnadevashish.com/">
-    <img width="88%" src="./metrics-performance.svg" alt="Live Portfolio Performance Metrics"/>
-  </a>
-</p>
+**GitHub activity**
 
-### 🐍 Contribution Journey
+<p align="center"><img width="480" src="./github-metrics.svg" alt="GitHub engineering metrics"/></p>
+
+**Language analytics**
+
+<p align="center"><img width="480" src="./metrics-languages.svg" alt="Programming language analytics"/></p>
+
+**Contribution calendar**
+
+<p align="center"><img width="480" src="./metrics-calendar.svg" alt="3D contribution calendar"/></p>
+
+**Portfolio performance**
+
+<p align="center"><a href="https://www.krishnadevashish.com/"><img width="480" src="./metrics-performance.svg" alt="Live portfolio performance metrics"/></a></p>
+
+**Contribution journey**
 
 <p align="center">
   <picture>
@@ -196,86 +133,10 @@ No matching repositories yet.
   </picture>
 </p>
 
-## 🔬 Engineering Lab
+## Let's connect
 
-<details>
-  <summary><b>🏗️ Frontend Architecture & System Design</b></summary>
+Open to conversations about frontend architecture, AI-powered products, engineering leadership and developer experience.
 
-  <br/>
+[Portfolio](https://www.krishnadevashish.com/) · [LinkedIn](https://www.linkedin.com/in/mrkd007/) · [Email](mailto:contact@krishnadevashish.com)
 
-  - Micro frontend architecture and module federation
-  - Scalable component and application architecture
-  - State management and data-fetching strategies
-  - SSR, SSG and rendering optimization
-  - Design systems and reusable component libraries
-  - Frontend performance and Core Web Vitals
-
-</details>
-
-<details>
-  <summary><b>🧠 Artificial Intelligence & LLM Engineering</b></summary>
-
-  <br/>
-
-  - LLM-powered product experiences
-  - Streaming and real-time AI interfaces
-  - Retrieval-augmented generation
-  - AI agents and orchestration workflows
-  - Prompt engineering and evaluation
-  - LLM observability, guardrails and PII protection
-
-</details>
-
-<details>
-  <summary><b>⚡ Real-Time & Full-Stack Engineering</b></summary>
-
-  <br/>
-
-  - WebSockets and Server-Sent Events
-  - Real-time analytics dashboards
-  - REST APIs and backend integration
-  - Node.js and Python-based services
-  - PostgreSQL and database architecture
-
-</details>
-
-<details>
-  <summary><b>🧪 Quality & Developer Experience</b></summary>
-
-  <br/>
-
-  - Unit, integration and end-to-end testing
-  - Accessibility and inclusive experiences
-  - CI/CD and automated engineering workflows
-  - Performance monitoring
-  - Developer tooling and maintainability
-
-</details>
-
-## 🌱 Currently Exploring
-
-| Focus Area | Learning & Building |
-| :--- | :--- |
-| AI Engineering | Agents, RAG and intelligent products |
-| Architecture | Advanced frontend and full-stack system design |
-| Backend | Node.js, Python, FastAPI and PostgreSQL |
-| Infrastructure | Docker, CI/CD and observability |
-| Leadership | Engineering quality and developer productivity |
-
-## 🤝 Let’s Connect
-
-I’m interested in meaningful conversations around frontend architecture, AI-powered products, engineering leadership and developer experience.
-
-<p align="center">
-  <a href="https://www.krishnadevashish.com/">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/mrkd007/">LinkedIn</a> •
-  <a href="mailto:contact@krishnadevashish.com">Email</a>
-</p>
-
-<p align="center">
-  <b>Build for people. Engineer for scale.</b>
-</p>
-
-<p align="center">
-  <i>Good engineering is not about writing more code. It is about making complex things simpler.</i>
-</p>
+**Build for people. Engineer for scale.**
