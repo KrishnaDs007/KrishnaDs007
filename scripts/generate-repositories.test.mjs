@@ -13,15 +13,26 @@ test('generation removes stale generated files only',async()=>{const root=await 
 
 test('presentation uses readable cards and omits empty groups',()=>{
   const empty=section({featured:[],recent:[],lab:[]});
-  assert.ok(empty.includes('## More projects'));
+  assert.ok(empty.includes('## More Projects'));
   assert.ok(!empty.includes('No matching repositories'));
   assert.ok(!empty.includes('Project showcase'));
   assert.ok(!empty.includes('Recently building'));
   assert.ok(!empty.includes('<details>'));
   const block=section(select(data));
-  assert.ok(block.includes('width="640"'));
+  assert.ok(block.includes('width="390"'));
   assert.ok(!block.includes('<table>'));
   assert.ok(block.includes('**Recently building**'));
   assert.ok(block.includes('Experiments &amp; learning repositories'));
   assert.ok(card(data[0]).includes('viewBox="0 0 640 200"'));
+});
+
+test('cards pair without a fixed-width table and handle an odd count',()=>{
+  const recent=[repo(20,'one'),repo(21,'two'),repo(22,'three')];
+  const block=section({featured:[],recent,lab:[]});
+  const imageRows=block.match(/<p align="center">\n[\s\S]*?<\/p>/g);
+  assert.equal(imageRows.length,2);
+  assert.equal((imageRows[0].match(/<img /g)||[]).length,2);
+  assert.equal((imageRows[1].match(/<img /g)||[]).length,1);
+  assert.ok(!block.includes('<table>'));
+  assert.equal((block.match(/width="390"/g)||[]).length,3);
 });

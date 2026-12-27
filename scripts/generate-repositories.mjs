@@ -49,11 +49,20 @@ ${lines.map((l,i)=>`<text x="24" y="${86+i*30}" font-size="23" fill="#d7eafb">${
 }
 const url = r=>`https://github.com/${OWNER}/${encodeURIComponent(r.name)}`;
 const file = r=>`repo-${r.id}.svg`;
+// Two cards fit a typical desktop README; inline images wrap without a fixed table on smaller screens.
+const CARD_WIDTH = 390;
 function grid(repos) {
-  return repos.map(r=>`<p align="center"><a href="${url(r)}"><img width="640" src="./assets/dynamic/${file(r)}" alt="${esc(r.name)} — ${esc(r.description||'GitHub repository')}"/></a></p>\n\n<p align="center"><a href="${url(r)}">${esc(r.name)}</a></p>`).join('\n\n');
+  const rows=[];
+  for(let i=0;i<repos.length;i+=2) {
+    const pair=repos.slice(i,i+2);
+    const images=pair.map(r=>`<a href="${url(r)}"><img width="${CARD_WIDTH}" src="./assets/dynamic/${file(r)}" alt="${esc(r.name)} — ${esc(r.description||'GitHub repository')}"/></a>`).join('\n  ');
+    const links=pair.map(r=>`<a href="${url(r)}">${esc(r.name)}</a>`).join(' &nbsp;|&nbsp; ');
+    rows.push(`<p align="center">\n  ${images}\n</p>\n\n<p align="center">${links}</p>`);
+  }
+  return rows.join('\n\n');
 }
 export function section(groups) {
-  const blocks=[START,'## More projects'];
+  const blocks=[START,'## More Projects'];
   if(groups.featured.length) blocks.push('**Project showcase**',grid(groups.featured));
   if(groups.recent.length) blocks.push('**Recently building**',grid(groups.recent));
   if(groups.lab.length) blocks.push('<details>\n<summary><b>Experiments &amp; learning repositories</b></summary>\n\n<ul>\n'+groups.lab.map(r=>`<li><a href="${url(r)}">${esc(r.name)}</a> — ${esc(shorten(r.description||r.language||'Repository',65))}</li>`).join('\n')+'\n</ul>\n\n</details>');
